@@ -5,3 +5,5 @@
 2.[https://travis-ci.org/ ](https://travis-ci.org/ ): for the continuous integration system
     
 3.[http://www.rubydoc.info/gems/pg/PG/Result](http://www.rubydoc.info/gems/pg/PG/Result) : for PG docs.
+
+4.[https://praveenatc42.wordpress.com/2015/09/15/how-to-do-networking-between-virtual-machines-in-virtualbox/](https://praveenatc42.wordpress.com/2015/09/15/how-to-do-networking-between-virtual-machines-in-virtualbox/) : for setting-up staging environment.
