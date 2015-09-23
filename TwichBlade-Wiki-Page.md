@@ -12,3 +12,4 @@
 
 6.[https://github.com/bbatsov/rubocop](https://github.com/bbatsov/rubocop) : Added rubocop for code analyzing.
 
+7.[https://github.com/yujinakayama/guard-rubocop/blob/master/Guardfile](https://github.com/yujinakayama/guard-rubocop/blob/master/Guardfile) : regex for gaurd file.
